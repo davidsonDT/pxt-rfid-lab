@@ -18,10 +18,6 @@ namespace RFIDLab {
     //% block="initialise RFID reader" weight=100
     export function init() {
         pins.digitalWritePin(DigitalPin.P16, 1)
-        pins.digitalWritePin(DigitalPin.P8, 0)
-        basic.pause(50)
-        pins.digitalWritePin(DigitalPin.P8, 1)
-        basic.pause(100)
         pins.spiPins(DigitalPin.P15, DigitalPin.P14, DigitalPin.P13)
         pins.spiFormat(8, 0)
         pins.spiFrequency(100000)
