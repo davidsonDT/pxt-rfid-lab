@@ -1,0 +1,1 @@
+{"name":"rfid-lab","version":"1.0.0","description":"RC522 RFID reader for micro:bit classroom projects","dependencies":{"core":"*"},"files":["main.ts","README.md"],"testFiles":["test.ts"],"public":true,"supportedTargets":["microbit"],"preferredEditor":"tsprj"}
